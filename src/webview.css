@@ -1,0 +1,178 @@
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top left, rgba(97, 190, 255, 0.18), transparent 30%),
+    linear-gradient(180deg, #0b1020 0%, #0f172a 100%);
+  color: #e5eef8;
+}
+
+.shell {
+  padding: 28px;
+  max-width: 1380px;
+  margin: 0 auto;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(260px, 0.7fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  color: #7fc7ff;
+  font-size: 0.72rem;
+  margin: 0 0 10px;
+}
+
+h1 {
+  font-size: clamp(2rem, 4vw, 4rem);
+  line-height: 1.02;
+  margin: 0;
+  max-width: 12ch;
+}
+
+.lede {
+  max-width: 60ch;
+  color: #b7c9da;
+  font-size: 1.02rem;
+  margin-top: 14px;
+}
+
+.status-card,
+.panel {
+  background: rgba(11, 17, 32, 0.72);
+  border: 1px solid rgba(131, 173, 214, 0.18);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(18px);
+  border-radius: 20px;
+}
+
+.status-card {
+  padding: 20px;
+  display: grid;
+  gap: 10px;
+  align-content: center;
+}
+
+.status-card strong {
+  font-size: 2rem;
+}
+
+.status-card span,
+.status-card small,
+.insight p,
+.card-row small,
+.empty p {
+  color: #9fb0c1;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 22px;
+}
+
+.grid.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.panel {
+  padding: 20px;
+}
+
+.panel h2 {
+  margin: 0 0 16px;
+  font-size: 1.1rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button {
+  appearance: none;
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 14px;
+  font: inherit;
+  color: #f5f9ff;
+  background: linear-gradient(135deg, #2f7cf6, #56c3ff);
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.06);
+}
+
+.helper-box {
+  margin-top: 18px;
+  border-radius: 16px;
+  padding: 16px;
+  background: rgba(96, 174, 255, 0.08);
+  border: 1px solid rgba(131, 173, 214, 0.12);
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.metric {
+  padding: 14px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.metric strong {
+  display: block;
+  font-size: 1.8rem;
+}
+
+.insight-list,
+.list {
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.insight,
+.card-row,
+.empty {
+  padding: 14px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.card-row {
+  display: grid;
+  gap: 4px;
+}
+
+.card-row span {
+  color: #8bd1ff;
+  font-size: 0.84rem;
+}
+
+.card-row.task.done {
+  opacity: 0.7;
+}
+
+@media (max-width: 1024px) {
+  .hero,
+  .grid,
+  .grid.three,
+  .metrics {
+    grid-template-columns: 1fr;
+  }
+}

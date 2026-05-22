@@ -1,0 +1,90 @@
+{
+  "name": "vector-os-team-hub",
+  "displayName": "Vector OS Team Hub",
+  "description": "Admin and team member task management inside VS Code.",
+  "version": "0.0.3",
+  "publisher": "mzainulabideen",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Vector-OS/Vector-OS-Team-Hub-VS-Code-Extension"
+  },
+  "icon": "./icon.png",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "vectorTeamHub.openDashboard",
+        "title": "Vector Team Hub: Open Dashboard",
+        "category": "Vector Team Hub"
+      },
+      {
+        "command": "vectorTeamHub.signIn",
+        "title": "Vector Team Hub: Sign In",
+        "category": "Vector Team Hub"
+      },
+      {
+        "command": "vectorTeamHub.signInMicrosoft",
+        "title": "Vector Team Hub: Sign In with Microsoft",
+        "category": "Vector Team Hub"
+      },
+      {
+        "command": "vectorTeamHub.signInGoogle",
+        "title": "Vector Team Hub: Sign In with Google",
+        "category": "Vector Team Hub"
+      },
+      {
+        "command": "vectorTeamHub.signOut",
+        "title": "Vector Team Hub: Sign Out",
+        "category": "Vector Team Hub"
+      },
+      {
+        "command": "vectorTeamHub.addMember",
+        "title": "Vector Team Hub: Add Member",
+        "category": "Vector Team Hub"
+      },
+      {
+        "command": "vectorTeamHub.assignTask",
+        "title": "Vector Team Hub: Assign Task",
+        "category": "Vector Team Hub"
+      },
+      {
+        "command": "vectorTeamHub.openAdminQuickPick",
+        "title": "Vector Team Hub: Admin Actions",
+        "category": "Vector Team Hub"
+      }
+      ,
+      {
+        "command": "vectorTeamHub.openTaskCreator",
+        "title": "Vector Team Hub: Open Task Creator UI",
+        "category": "Vector Team Hub"
+      }
+    ],
+    "views": {
+      "explorer": [
+        {
+          "id": "vectorTeamHubSidebar",
+          "name": "Vector Team Hub"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "tsc -p ./ --noEmit",
+    "package:vsix": "npx @vscode/vsce package",
+    "publish:vsce": "npx @vscode/vsce publish"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "@types/vscode": "^1.90.0",
+    "typescript": "^5.5.4"
+  }
+}
