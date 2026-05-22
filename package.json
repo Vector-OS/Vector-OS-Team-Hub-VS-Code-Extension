@@ -2,7 +2,7 @@
   "name": "vector-os-team-hub",
   "displayName": "Vector OS Team Hub",
   "description": "Admin and team member task management inside VS Code.",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "publisher": "mzainulabideen",
   "repository": {
     "type": "git",
